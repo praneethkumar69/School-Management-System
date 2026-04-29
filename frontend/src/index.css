@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f5f6fa;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Scrollbar ──────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+
+/* ── Typography helpers ─────────────────────────────────────────── */
+.page-title {
+  font-size: 1.625rem;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.5px;
+}
+
+/* ── Card base ──────────────────────────────────────────────────── */
+.clean-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  transition: box-shadow 0.2s ease;
+}
+.clean-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.09);
+}
+
+/* ── Table refinements ──────────────────────────────────────────── */
+.MuiTableRow-root:hover {
+  background: #fafafa !important;
+}
+.MuiTableCell-head {
+  font-weight: 600 !important;
+  font-size: 0.75rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.6px !important;
+  color: #6b7280 !important;
+  border-bottom: 1px solid #f3f4f6 !important;
+}
+
+/* ── Smooth transitions ─────────────────────────────────────────── */
+.MuiButton-root,
+.MuiPaper-root,
+.MuiChip-root {
+  transition: all 0.18s ease !important;
+}
+
+/* ── Focus rings ────────────────────────────────────────────────── */
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-width: 1.5px !important;
+}
+
+/* ── Login page background ──────────────────────────────────────── */
+.login-bg {
+  background: #0f172a;
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(99,102,241,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 20%, rgba(59,130,246,0.08) 0%, transparent 60%);
+}
